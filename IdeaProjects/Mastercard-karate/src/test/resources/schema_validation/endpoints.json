@@ -1,0 +1,23 @@
+{
+  "openWeather": {
+    "baseUrl": "https://api.openweathermap.org/data/2.5",
+    "endpoints": {
+      "weather": "/weather"
+    },
+    "apiKey": "abc123yourOpenWeatherKey"
+  },
+  "catApi": {
+    "baseUrl": "https://api.thecatapi.com/v1",
+    "endpoints": {
+      "search": "/images/search"
+    },
+    "apiKey": "xyz987yourCatApiKey"
+  },
+  "nasaApi": {
+    "baseUrl": "https://api.nasa.gov",
+    "endpoints": {
+      "apod": "/planetary/apod"
+    },
+    "apiKey": "nasaDemoKeyOrYourOwn"
+  }
+}

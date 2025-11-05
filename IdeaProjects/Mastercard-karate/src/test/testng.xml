@@ -1,0 +1,11 @@
+<suite name="Karate-TestNG-Suite">
+    <listeners>
+        <listener class-name="com.sendbox.Utils.RetryAnnotationTransformer"/>
+    </listeners>
+
+    <test name="API Tests">
+        <classes>
+            <class name="com.sendbox.runners.DevEnvRunner"/>
+        </classes>
+    </test>
+</suite>

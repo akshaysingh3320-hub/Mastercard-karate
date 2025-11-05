@@ -1,0 +1,6 @@
+{
+  "name": "Akshay",
+  "job": "QA Engineer",
+  "id": "#ignore",       // ignore dynamic fields
+  "createdAt": "#ignore"
+}

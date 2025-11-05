@@ -1,0 +1,10 @@
+{
+  "base.url": "https://reqres.in/api",
+  "db.url": "jdbc:postgresql://localhost:5432/payments",
+  "db.username": "test_user",
+  "db.password": "secret123",
+  "tls.truststore.location": "/opt/certs/truststore.jks",
+  "tls.truststore.pswd": "changeit",
+  "payment.schema": "PAYMENT_OWNER",
+  "apiKey": "fakeApiKey123"
+}

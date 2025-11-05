@@ -1,0 +1,14 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="Karate Suite" parallel="classes" thread-count="3">
+
+    <listeners>
+        <listener class-name="com.sendbox.Utils.RetryAnnotationTransformer"/>
+    </listeners>
+
+    <test name="Parallel Karate Tests">
+        <classes>
+            <class name="com.sendbox.runners.DevEnvRunner"/>
+            <class name="com.sendbox.runners.QaEnvRunner"/>
+        </classes>
+    </test>
+</suite>
